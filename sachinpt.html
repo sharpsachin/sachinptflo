@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Sachin Portfolio</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', Arial, sans-serif;
+      font-weight: 900;
+      scroll-behavior: smooth;
+      background: #000;
+      color: white;
+    }
+
+    nav {
+      position: fixed;
+      top: 0;
+      width: 100%;
+      background: rgba(0,0,0,0.9);
+      padding: 15px;
+      text-align: center;
+      z-index: 1000;
+    }
+    nav a {
+      color: orange;
+      font-weight: bold;
+      margin: 0 15px;
+      text-decoration: none;
+      transition: 0.3s;
+    }
+    nav a:hover { color: cyan; }
+
+    header {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      height: 100vh;
+      text-align: center;
+    }
+    header img {
+      width: 180px;
+      border-radius: 50%;
+      box-shadow: 0 0 30px rgb(0, 225, 255);
+      margin-bottom: 20px;
+      transition: transform 0.3s;
+    }
+    header img:hover { transform: scale(1.1); }
+    h1 { font-size: 2.5rem; color: rgb(50, 182, 205); }
+    .typing {
+      font-size: 1.2rem;
+      color: darkblue;
+      white-space: nowrap;
+      overflow: hidden;
+      width: 0;
+      animation: typing 4s steps(40, end) forwards, blink 0.7s infinite;
+    }
+    @keyframes typing { from { width: 0; } to { width: 100%; } }
+    @keyframes blink { 50% { border-color: transparent; } }
+
+    section {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 60px 10%;
+      min-height: 100vh;
+    }
+    section img {
+      width: 250px;
+      border-radius: 12px;
+      box-shadow: 0 0 20px rgba(0,255,255,0.6);
+      transition: transform 0.3s;
+    }
+    section img:hover { transform: scale(1.05); }
+    section .content { flex: 1; margin-left: 40px; }
+    h2 { color: yellow; margin-bottom: 20px; }
+    h4 { color: lime; }
+    p, li { font-size: 18px; line-height: 1.6; }
+
+    #home  { background: linear-gradient(135deg, #1a2a6c, #b21f1f, #fdbb2d); }
+    #summary  { background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);text-align: center; }
+    #edu { background: linear-gradient(135deg, #0f2027, #203a43, #2c5364); }
+    #i { background: linear-gradient(135deg, #42275a, #734b6d); }
+    #skill { background: linear-gradient(135deg, #1a2a6c, #b21f1f, #fdbb2d); }
+    #lang { background: linear-gradient(135deg, #0f2027, #203a43, #2c5364); }
+    #pjt { background: linear-gradient(135deg, #000428, #004e92); }
+    #achievements{ background: linear-gradient(135deg, #0f2027, #203a43, #2c5364); }
+    #hobbies { background: linear-gradient(135deg, #42275a, #734b6d); }
+    #con { background: linear-gradient(135deg, #111, #333); }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #111;
+      color: gray;
+    }
+  </style>
+</head>
+<body>
+  
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#summary">Career objective</a>
+    <a href="#edu">Education</a>
+    <a href="#i">Internship</a>
+    <a href="#skill">Skills</a>
+    <a href="#lang">Languages</a>
+    <a href="#pjt">Projects</a>
+    <a href="#achievements">Achievements</a>
+    <a href="#hobbies">Hobbies</a>
+    <a href="#con">Contact</a>
+  </nav>
+
+  <header id="home">
+    <img src="sachin.jpg" alt="Sachin image"/>
+    <h1>Sachithanantham N E</h1>
+    <p class="typing">SOFTWARE DEVELOPER AT QUADPROSOFT </p>
+  </header>
+
+  <section id="summary">
+    <div class="content">
+      <h2>Career objective</h2>
+      <h4>
+        To leverage my software development and coding skills in a dynamic environment, 
+        seeking a role focused on designing, developing, and optimizing software solutions. 
+        Passionate about clean code, system architecture, and performance optimization. 
+        Committed to continuous learning, problem solving, and professional growth.
+      </h4>
+    </div>
+  </section>
+
+  <section id="edu">
+    <img src="edc.jpg" alt="Education">
+    <div class="content">
+      <h2>Education</h2>
+      <h4>MCA - Kgisl IIM, Coimbatore (2023-2025) | 76%</h4>
+      <h4>BCA - Indo American College, Cheyyar (2020-2023) | 76%</h4>
+    </div>
+  </section>
+
+  <section id="i">
+    <img src="internship.jpg" alt="Internship">
+    <div class="content">
+      <h2>Internship</h2>
+      <h4>Fullstack Developer Intern - Vcodez Company (2025)</h4>
+      <ul>
+        <li>Built carbon emission framework for households & industries</li>
+        <li>Implemented decision tree algorithm for precision</li>
+        <li>Delivered scalable sustainability tool</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="skill">
+    <img src="skills.jpg" alt="Skills">
+    <div class="content">
+      <h2>Skills</h2>
+      <ul>
+        <li>Web Development (HTML, CSS, JS, React)</li>
+        <li>SQL & Database Management</li>
+        <li>Java Programming</li>
+        <li>Git & GitHub</li>
+        <li>Excel & Data Analysis</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="lang">
+    <img src="language.jpg" alt="Languages">
+    <div class="content">
+      <h2>Languages</h2>
+      <ul>
+        <li>Tamil (Native)</li>
+        <li>English (Professional)</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="pjt">
+    <img src="project.jpg" alt="Projects">
+    <div class="content">
+      <h2>Projects</h2>
+      <h4>TextXpert - Testing Lifecycle</h4>
+      <ul>
+        <li>Secure booking & tracking</li>
+        <li>Authentication & reporting using PHP, MySQL, AJAX</li>
+      </ul>
+      <h4>2048 Game Dashboard</h4>
+      <ul>
+        <li>Designed multiple versions of the game 2048 game (3*3,6*6,12*12)in plain JS</li>
+        <li>Integrated logic/signup with localstorage based persistence of user data and high score</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="achievements">
+    <img src="achievements.jpg" alt="Achievements">
+    <div class="content">
+      <h2>Achievements & Certifications</h2>
+      <ul>
+        <li>Internship Certificate</li>
+        <li>Hackathon Winner</li>
+        <li>Coursera 50+ Certifications</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="hobbies">
+    <img src="hobbies.jpg" alt="Hobbies">
+    <div class="content">
+      <h2>Hobbies</h2>
+      <ul>
+        <li>🎮 Gaming - Exploring logic-based and strategy games to relax and challenge myself.</li>
+        <li>♟️ Chess - Playing chess sharpens my problem-solving and strategic thinking skills.</li>
+        <li>🏃 Fitness - Jogging and yoga to maintain focus, discipline, and health.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="con">
+    <img src="contact.jpg" alt="Contact">
+    <div class="content">
+      <h2>Contact</h2>
+      <ul>
+        <li>📞 Phone: 9025305459</li>
+        <li>📧 Email: sharpsachin222@gmail.com</li>
+        <li>💻 GitHub: <a href="https://github.com/sharpsachin" target="_blank" style="color:cyan;">sharpsachin</a></li>
+        <li>🔗 LinkedIn: <a href="https://www.linkedin.com/in/sachithanantham-n-e-d05y2002/" target="_blank" style="color:cyan;">linkedin.com/in/sachin</a></li>
+      </ul>
+    </div>
+  </section>
+
+  <footer>
+    © 2025 Sachin Portfolio 
+  </footer>
+</body>
+</html>
